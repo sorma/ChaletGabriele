@@ -10,9 +10,10 @@ export default function LegalPage({ dict, type }) {
     [dict.legal.email, site.business.privacyEmail],
     [dict.legal.vat, site.business.vatId],
     ...(type === 'privacy' ? [
-      [dict.legal.retention, site.privacy.retention],
-      [dict.legal.basis, site.privacy.legalBasis],
-      [dict.legal.transfers, site.privacy.internationalTransfers],
+      // Testi tradotti nei dizionari (privacy.details), confermati dal titolare.
+      [dict.legal.retention, document.details?.retention],
+      [dict.legal.basis, document.details?.legalBasis],
+      [dict.legal.transfers, document.details?.internationalTransfers],
     ] : []),
   ];
   return <article className={`container ${styles.page}`}>

@@ -10,7 +10,7 @@ export default function Nav({ dict, lang = 'it' }) {
   ];
 
   return (
-    <nav className={styles.mainNav} aria-label="Navigazione principale">
+    <nav className={styles.mainNav} aria-label={dict?.nav?.ariaLabel}>
       {links.map((link) => {
         // Base route starts with lang, e.g. /en or /en/menu
         const localizedHref = link.href === '/' ? `/${lang}` : `/${lang}${link.href}`;

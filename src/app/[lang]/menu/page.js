@@ -7,6 +7,7 @@ import { MenuAlaCartaClient, MenuSelfClient } from './MenuClient';
 import { getMenu as loadMenu } from '@/lib/menu';
 import { pageMetadata } from '@/lib/site';
 import { getDictionary } from '@/i18n/dictionaries';
+import { phone } from '@/config/business';
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }) {
@@ -48,14 +49,14 @@ export default async function Page({ params }) {
           </p>
           <p className={styles.openingNote}>
             {dict.menu.opening.note}
-            <a href="tel:031963624" className={styles.openingPhone}>031 963624</a>
+            <a href={phone.href} className={styles.openingPhone}>{phone.display}</a>
           </p>
         </div>
       </section>
 
       {unavailable && <div className="container" role="status">
         <h2>{dict.menu.unavailable.title}</h2>
-        <p>{dict.menu.unavailable.text} <a href="tel:+39031963624">031 963624</a></p>
+        <p>{dict.menu.unavailable.text} <a href={phone.href}>{phone.display}</a></p>
       </div>}
 
       {!unavailable && <>
@@ -64,7 +65,7 @@ export default async function Page({ params }) {
           <p className={styles.eyebrow}>{dict.menu.alacarta.eyebrow}</p>
           <h2 className={styles.sectionTitle}>{dict.menu.alacarta.title}</h2>
           {alacarta.length > 0 && (
-            <MenuAlaCartaClient categorie={alacarta} />
+            <MenuAlaCartaClient categorie={alacarta} label={dict.menu.alacarta.title} />
           )}
         </div>
       </section>
@@ -100,7 +101,7 @@ export default async function Page({ params }) {
                     <span key={i} className={styles.inclusoBadge}>{item}</span>
                   ))}
                 </div>
-                <a href="tel:031963624" className={styles.menuCardBtn}>
+                <a href={phone.href} className={styles.menuCardBtn}>
                   {dict.menu.fissi.btn}
                 </a>
               </div>
@@ -115,7 +116,7 @@ export default async function Page({ params }) {
           <h2 className={styles.sectionTitle}>{dict.menu.self.title}</h2>
           <p className={styles.sectionSub}>{dict.menu.self.sub}</p>
           {selfCategorie.length > 0 && (
-            <MenuSelfClient selfCategorie={selfCategorie} />
+            <MenuSelfClient selfCategorie={selfCategorie} label={dict.menu.self.title} />
           )}
         </div>
       </section>
@@ -132,7 +133,7 @@ export default async function Page({ params }) {
             </p>
           </div>
           <div className={styles.ctaActions}>
-            <a href="tel:031963624" className={styles.ctaBtn}>📞 031 963624</a>
+            <a href={phone.href} className={styles.ctaBtn}>📞 {phone.display}</a>
             <Link href={localizeUrl("/contatti")} className={styles.ctaBtnGhost}>{dict.menu.cta.btnGhost}</Link>
           </div>
         </div>

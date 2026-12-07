@@ -5,7 +5,8 @@
     "menu": "Menü",
     "webcam": "Webcam",
     "news": "Neuigkeiten",
-    "contatti": "Kontakt"
+    "contatti": "Kontakt",
+    "ariaLabel": "Hauptnavigation"
   },
   "header": {
     "prenota": "Buchen",
@@ -53,8 +54,13 @@
       "where": "Wo wir sind",
       "whereText": "Piano Rancio, Bellagio (CO)<br />Leicht erreichbar, große Parkplätze",
       "hours": "Öffnungszeiten",
-      "hoursText": "Montagabend und<br />den ganzen Dienstag geschlossen",
       "booking": "Reservierungen"
+    },
+    "images": {
+      "hero": "Panoramablick auf den Comer See",
+      "intro": "Berghütte bei Sonnenuntergang",
+      "signature": "Polenta mit traditionellem Ragù",
+      "panorama": "Terrasse mit Blick auf den Comer See"
     }
   },
   "about": {
@@ -103,6 +109,11 @@
       "title": "Fast siebzig Jahre und derselbe Kessel",
       "p1": "Gabriele und Nuccia sind nicht mehr hier, aber der Geist, mit dem sie diesen Ort eröffnet haben, ist intakt geblieben. Die Küche funktioniert immer noch wie damals: echte Rohstoffe, lokale Rezepte, keine Abkürzungen.",
       "p2": "Wer hierherauf kommt, weiß es. Man kommt nicht zufällig in die Polentoteca. Man kommt, weil man gehört hat, dass sich der Aufstieg lohnt. Und jedes Mal geht man mit dem Gefühl, etwas Echtes gegessen zu haben."
+    },
+    "images": {
+      "founders": "Nuccia und Gabriele, Gründer des Chalets, in den 1960er Jahren",
+      "toc": "Der Tóc im Kupferkessel, ein typisches Gericht aus Bellagio",
+      "exterior": "Chalet Gabriele von außen"
     }
   },
   "menu": {
@@ -134,8 +145,8 @@
       "btnGhost": "Kontaktieren Sie uns →"
     },
     "unavailable": {
-      "title": "Speisekarte vor?bergehend nicht verf?gbar",
-      "text": "F?r aktuelle Gerichte, Preise und Allergene rufen Sie uns an:"
+      "title": "Speisekarte vorübergehend nicht verfügbar",
+      "text": "Für aktuelle Gerichte, Preise und Allergene rufen Sie uns an:"
     }
   },
   "contact": {
@@ -219,25 +230,30 @@
     "sections": [
       {
         "title": "Besuch und technische Daten",
-        "text": "Die Website stellt das Restaurant und die Speisekarte vor. Sie enth?lt keine Kontaktformulare, Benutzerkonten oder Verkehrsanalysen. Cloudflare kann IP-Adressen, Anfragen und technische Daten f?r Betrieb und Sicherheit verarbeiten."
+        "text": "Die Website stellt das Restaurant und die Speisekarte vor. Sie enthält keine Kontaktformulare, Benutzerkonten oder Verkehrsanalysen. Cloudflare kann IP-Adressen, Anfragen und technische Daten für Betrieb und Sicherheit verarbeiten."
       },
       {
-        "title": "Speicherung auf dem Ger?t",
-        "text": "sessionStorage merkt sich w?hrend der Sitzung, ob die Einf?hrung angezeigt wurde. Dieser Wert wird nicht an den Server gesendet. Schriftarten werden von dieser Website bereitgestellt."
+        "title": "Speicherung auf dem Gerät",
+        "text": "sessionStorage merkt sich während der Sitzung, ob die Einführung angezeigt wurde. Dieser Wert wird nicht an den Server gesendet. Schriftarten werden von dieser Website bereitgestellt."
       },
       {
         "title": "Google-Karte",
-        "text": "Die Karte wird nicht automatisch geladen. Durch Laden wird Google aktiviert; IP-Adresse und Cookies k?nnen nach dessen Datenschutzhinweisen verarbeitet werden. Die Auswahl gilt f?r die ge?ffnete Seite. Das Schlie?en l?scht keine bereits an Google ?bermittelten Daten."
+        "text": "Die Karte wird nicht automatisch geladen. Durch Laden wird Google aktiviert; IP-Adresse und Cookies können nach dessen Datenschutzhinweisen verarbeitet werden. Die Auswahl gilt für die geöffnete Seite. Das Schließen löscht keine bereits an Google übermittelten Daten."
       },
       {
         "title": "Telefonkontakt",
-        "text": "Reservierungen erfolgen telefonisch au?erhalb dieser Website. Der Verantwortliche muss die Informationen zur Bearbeitung von Anfragen und Reservierungen erg?nzen."
+        "text": "Reservierungen sind nur telefonisch möglich, außerhalb dieser Website. Dafür notieren wir Name, Telefonnummer, Datum und Personenzahl sowie eventuelle besondere Wünsche. Wenn Sie uns Allergien oder Unverträglichkeiten mitteilen, verwenden wir diese nur zur Zubereitung Ihres Essens. Diese Daten werden weder für Werbung genutzt noch an Dritte weitergegeben und wie unter „Speicherdauer“ beschrieben aufbewahrt."
       },
       {
         "title": "Ihre Rechte",
-        "text": "Soweit nach der DSGVO anwendbar, k?nnen Sie Auskunft, Berichtigung, L?schung, Einschr?nkung und Daten?bertragbarkeit verlangen, widersprechen und Beschwerde bei der italienischen Datenschutzbeh?rde einlegen."
+        "text": "Soweit nach der DSGVO anwendbar, können Sie Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit verlangen, widersprechen und Beschwerde bei der italienischen Datenschutzbehörde einlegen."
       }
-    ]
+    ],
+    "details": {
+      "retention": "Technische Nutzungsdaten (Protokolle des Hosting-Anbieters): so lange, wie es für Sicherheit und Betrieb der Website erforderlich ist, gemäß den Richtlinien von Cloudflare. Telefonisch für eine Reservierung mitgeteilte Daten (Name, Telefonnummer, Datum, Personenzahl und eventuelle Bedürfnisse wie Allergien oder Unverträglichkeiten): bis zum Reservierungstermin und in jedem Fall höchstens 30 Tage, sofern keine gesetzlichen Pflichten bestehen. Die Markierung für die Startanimation verbleibt nur auf dem Gerät der Nutzer und wird beim Schließen des Tabs gelöscht.",
+      "legalBasis": "Technische Nutzungsdaten: berechtigtes Interesse des Verantwortlichen am Betrieb und an der Sicherheit der Website (Art. 6 Abs. 1 lit. f DSGVO). Telefonische Reservierungen: Durchführung vorvertraglicher Maßnahmen auf Anfrage der betroffenen Person (Art. 6 Abs. 1 lit. b DSGVO). Vom Gast mitgeteilte Angaben zu Allergien oder Unverträglichkeiten: ausdrückliche Einwilligung der betroffenen Person, ausschließlich zur Zubereitung des Essens (Art. 9 Abs. 2 lit. a DSGVO). Google-Karte: Einwilligung der Nutzer durch Klick auf die Schaltfläche zum Laden (Art. 6 Abs. 1 lit. a DSGVO). Gesetzliche Pflichten, soweit anwendbar (Art. 6 Abs. 1 lit. c DSGVO).",
+      "internationalTransfers": "Cloudflare, Inc. (USA), Anbieter von Hosting und CDN, ist Auftragsverarbeiter: Übermittlungen in die USA erfolgen auf Grundlage des EU-U.S. Data Privacy Framework und der Standardvertragsklauseln der Europäischen Kommission. Google LLC (USA) erhält Daten nur, wenn die Karte geladen wird, als eigenständiger Verantwortlicher gemäß der eigenen Datenschutzerklärung. Keine weiteren Übermittlungen außerhalb des Europäischen Wirtschaftsraums."
+    }
   },
   "termini": {
     "eyebrow": "Allgemeine Geschäftsbedingungen",
@@ -246,28 +262,28 @@
     "sections": [
       {
         "title": "Nutzung der Website",
-        "text": "Die Website informiert ?ber Polentoteca Chalet Gabriele und die Speisekarte. Online-K?ufe und Reservierungen sind nicht m?glich."
+        "text": "Die Website informiert über Polentoteca Chalet Gabriele und die Speisekarte. Online-Käufe und Reservierungen sind nicht möglich."
       },
       {
         "title": "Reservierungen",
-        "text": "F?r Verf?gbarkeit und Best?tigung rufen Sie +39 031 963624 an. Bedingungen f?r Gruppen, Stornierungen und besondere Leistungen sind direkt mit dem Restaurant zu vereinbaren."
+        "text": "Für Verfügbarkeit und Bestätigung rufen Sie +39 031 963624 an. Bedingungen für Gruppen, Stornierungen und besondere Leistungen sind direkt mit dem Restaurant zu vereinbaren."
       },
       {
         "title": "Speisekarte und Angaben",
-        "text": "Gerichte, Verf?gbarkeit, Preise und ?ffnungszeiten k?nnen sich ?ndern. Best?tigen Sie Angaben vor Reservierung oder Bestellung, insbesondere bei Allergien oder Unvertr?glichkeiten."
+        "text": "Gerichte, Verfügbarkeit, Preise und Öffnungszeiten können sich ändern. Bestätigen Sie Angaben vor Reservierung oder Bestellung, insbesondere bei Allergien oder Unverträglichkeiten."
       },
       {
         "title": "Externe Dienste",
-        "text": "Externe Links und die Google-Karte f?hren zu Diensten mit den Bedingungen ihrer jeweiligen Anbieter."
+        "text": "Externe Links und die Google-Karte führen zu Diensten mit den Bedingungen ihrer jeweiligen Anbieter."
       }
     ]
   },
   "map": {
     "title": "Karte und Anfahrt",
-    "notice": "Diese Karte wird von Google bereitgestellt. Beim Laden wird eine Verbindung zu Google hergestellt; dabei k?nnen Ihre IP-Adresse ?bermittelt und Cookies verwendet werden. Lesen Sie zuvor die Datenschutzhinweise.",
+    "notice": "Diese Karte wird von Google bereitgestellt. Beim Laden wird eine Verbindung zu Google hergestellt; dabei können Ihre IP-Adresse übermittelt und Cookies verwendet werden. Lesen Sie zuvor die Datenschutzhinweise.",
     "load": "Google-Karte laden",
-    "close": "Karte schlie?en",
-    "external": "Anfahrt in Google Maps ?ffnen",
+    "close": "Karte schließen",
+    "external": "Anfahrt in Google Maps öffnen",
     "privacy": "Google-Datenschutz"
   },
   "footer": {
@@ -276,14 +292,14 @@
     "rights": "Alle Rechte vorbehalten."
   },
   "legal": {
-    "draft": "Entwurf: Unternehmensangaben m?ssen vor Ver?ffentlichung erg?nzt und best?tigt werden.",
-    "pending": "Vom Verantwortlichen zu best?tigen",
+    "draft": "Entwurf: Unternehmensangaben müssen vor Veröffentlichung ergänzt und bestätigt werden.",
+    "pending": "Vom Verantwortlichen zu bestätigen",
     "owner": "Verantwortlicher",
     "address": "Anschrift",
     "email": "Datenschutzkontakt",
     "vat": "Umsatzsteuer-ID",
     "retention": "Speicherdauer",
     "basis": "Rechtsgrundlage",
-    "transfers": "Internationale ?bermittlungen"
+    "transfers": "Internationale Übermittlungen"
   }
 }

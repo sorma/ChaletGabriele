@@ -5,7 +5,8 @@
     "menu": "Menú",
     "webcam": "Webcam",
     "news": "Noticias",
-    "contatti": "Contacto"
+    "contatti": "Contacto",
+    "ariaLabel": "Navegación principal"
   },
   "header": {
     "prenota": "Reservar",
@@ -53,8 +54,13 @@
       "where": "Dónde estamos",
       "whereText": "Piano Rancio, Bellagio (CO)<br />Fácil acceso, amplio aparcamiento",
       "hours": "Horario",
-      "hoursText": "Cerrado el lunes por la noche<br />y el martes todo el día",
       "booking": "Reservas"
+    },
+    "images": {
+      "hero": "Vista panorámica del lago de Como",
+      "intro": "Chalet de montaña al atardecer",
+      "signature": "Polenta con ragú tradicional",
+      "panorama": "Terraza con vistas al lago de Como"
     }
   },
   "about": {
@@ -103,6 +109,11 @@
       "title": "Casi setenta años y la misma olla",
       "p1": "Gabriele y Nuccia ya no están, pero el espíritu con el que abrieron este lugar se ha mantenido intacto. La cocina sigue funcionando como entonces: materias primas reales, recetas locales, sin atajos.",
       "p2": "Quienes suben aquí lo saben. No vienes a la Polentoteca por casualidad. Vienes porque escuchaste que vale la pena subir. Y cada vez te vas con la sensación de haber comido algo real."
+    },
+    "images": {
+      "founders": "Nuccia y Gabriele, fundadores del chalet, en los años 60",
+      "toc": "El Tóc en la olla de cobre, plato típico de Bellagio",
+      "exterior": "Chalet Gabriele visto desde fuera"
     }
   },
   "menu": {
@@ -134,8 +145,8 @@
       "btnGhost": "Contáctanos →"
     },
     "unavailable": {
-      "title": "Men? temporalmente no disponible",
-      "text": "Para platos, precios y al?rgenos actualizados, ll?manos:"
+      "title": "Menú temporalmente no disponible",
+      "text": "Para platos, precios y alérgenos actualizados, llámanos:"
     }
   },
   "contact": {
@@ -218,26 +229,31 @@
     "lead": "Información sobre el tratamiento de datos personales conforme al Reglamento UE 2016/679 (RGPD).",
     "sections": [
       {
-        "title": "Navegaci?n y datos t?cnicos",
-        "text": "El sitio presenta el restaurante y su men?. No contiene formularios de contacto, cuentas ni an?lisis de tr?fico. Cloudflare puede tratar direcciones IP, solicitudes y datos t?cnicos para prestar y proteger el servicio."
+        "title": "Navegación y datos técnicos",
+        "text": "El sitio presenta el restaurante y su menú. No contiene formularios de contacto, cuentas ni análisis de tráfico. Cloudflare puede tratar direcciones IP, solicitudes y datos técnicos para prestar y proteger el servicio."
       },
       {
         "title": "Almacenamiento en el dispositivo",
-        "text": "El sitio utiliza sessionStorage durante la sesi?n para recordar si se ha mostrado la animaci?n inicial. El dato no se env?a al servidor. Las fuentes se sirven desde este sitio."
+        "text": "El sitio utiliza sessionStorage durante la sesión para recordar si se ha mostrado la animación inicial. El dato no se envía al servidor. Las fuentes se sirven desde este sitio."
       },
       {
         "title": "Mapa de Google",
-        "text": "El mapa no se carga autom?ticamente. Al cargarlo se activa Google, que puede tratar la direcci?n IP y cookies seg?n su pol?tica de privacidad. La elecci?n se aplica a la p?gina abierta; cerrar el mapa no elimina los datos ya recibidos por Google."
+        "text": "El mapa no se carga automáticamente. Al cargarlo se activa Google, que puede tratar la dirección IP y cookies según su política de privacidad. La elección se aplica a la página abierta; cerrar el mapa no elimina los datos ya recibidos por Google."
       },
       {
-        "title": "Contacto telef?nico",
-        "text": "Las reservas se realizan por tel?fono, fuera del sitio. El responsable debe completar la informaci?n sobre la gesti?n de consultas y reservas."
+        "title": "Contacto telefónico",
+        "text": "Las reservas se hacen solo por teléfono, fuera de este sitio. Para gestionarlas anotamos nombre, número de teléfono, fecha y número de personas, además de posibles peticiones especiales. Si nos comunicas alergias o intolerancias, las usamos solo para preparar el servicio. Estos datos no se usan para marketing ni se comunican a terceros, y se conservan como se indica en «Conservación de datos»."
       },
       {
         "title": "Derechos",
-        "text": "Cuando proceda seg?n el RGPD, puedes solicitar acceso, rectificaci?n, supresi?n, limitaci?n, portabilidad u oposici?n y presentar una reclamaci?n ante la autoridad italiana de protecci?n de datos."
+        "text": "Cuando proceda según el RGPD, puedes solicitar acceso, rectificación, supresión, limitación, portabilidad u oposición y presentar una reclamación ante la autoridad italiana de protección de datos."
       }
-    ]
+    ],
+    "details": {
+      "retention": "Datos técnicos de navegación (registros del proveedor de alojamiento): durante el tiempo necesario para la seguridad y el funcionamiento del sitio, según las políticas de Cloudflare. Datos comunicados por teléfono para una reserva (nombre, número de teléfono, fecha, número de personas y posibles necesidades como alergias o intolerancias): hasta la fecha de la reserva y, en cualquier caso, no más de 30 días, salvo obligaciones legales. El indicador de la animación inicial permanece solo en el dispositivo del usuario y se elimina al cerrar la pestaña.",
+      "legalBasis": "Datos técnicos de navegación: interés legítimo del responsable en el funcionamiento y la seguridad del sitio (art. 6.1.f RGPD). Reservas telefónicas: aplicación de medidas precontractuales a petición del interesado (art. 6.1.b RGPD). Información sobre alergias o intolerancias comunicada por el cliente: consentimiento explícito del interesado, únicamente para preparar el servicio (art. 9.2.a RGPD). Mapa de Google: consentimiento del usuario, expresado con el botón de carga (art. 6.1.a RGPD). Posibles obligaciones legales, cuando proceda (art. 6.1.c RGPD).",
+      "internationalTransfers": "Cloudflare, Inc. (EE. UU.), proveedor de alojamiento y CDN, actúa como encargado del tratamiento: las transferencias a Estados Unidos se basan en el Marco de Privacidad de Datos UE-EE. UU. y en las cláusulas contractuales tipo de la Comisión Europea. Google LLC (EE. UU.) recibe datos solo si el usuario carga el mapa, como responsable independiente según su propia política de privacidad. No hay otras transferencias fuera del Espacio Económico Europeo."
+    }
   },
   "termini": {
     "eyebrow": "Términos y Condiciones",
@@ -246,14 +262,14 @@
     "sections": [
       {
         "title": "Uso del sitio",
-        "text": "El sitio informa sobre Polentoteca Chalet Gabriele y su men?. No permite compras ni reservas en l?nea."
+        "text": "El sitio informa sobre Polentoteca Chalet Gabriele y su menú. No permite compras ni reservas en línea."
       },
       {
         "title": "Reservas",
-        "text": "Contacta al restaurante en el +39 031 963624 para disponibilidad y confirmaci?n. Las condiciones para grupos, cancelaciones y servicios especiales deben acordarse directamente."
+        "text": "Contacta al restaurante en el +39 031 963624 para disponibilidad y confirmación. Las condiciones para grupos, cancelaciones y servicios especiales deben acordarse directamente."
       },
       {
-        "title": "Men? e informaci?n",
+        "title": "Menú e información",
         "text": "Los platos, precios, horarios y disponibilidad pueden cambiar. Confirma los detalles antes de reservar o pedir, especialmente en caso de alergias o intolerancias."
       },
       {
@@ -264,26 +280,26 @@
   },
   "map": {
     "title": "Mapa e indicaciones",
-    "notice": "Google proporciona este mapa. Al cargarlo te conectas a sus servicios, que pueden recibir tu direcci?n IP y utilizar cookies. Puedes leer su pol?tica de privacidad antes de continuar.",
+    "notice": "Google proporciona este mapa. Al cargarlo te conectas a sus servicios, que pueden recibir tu dirección IP y utilizar cookies. Puedes leer su política de privacidad antes de continuar.",
     "load": "Cargar mapa de Google",
     "close": "Cerrar mapa",
     "external": "Abrir indicaciones en Google Maps",
     "privacy": "Privacidad de Google"
   },
   "footer": {
-    "navigation": "Navegaci?n",
-    "information": "Informaci?n",
+    "navigation": "Navegación",
+    "information": "Información",
     "rights": "Todos los derechos reservados."
   },
   "legal": {
-    "draft": "Borrador: los datos de la empresa deben completarse y confirmarse antes de la publicaci?n.",
+    "draft": "Borrador: los datos de la empresa deben completarse y confirmarse antes de la publicación.",
     "pending": "Por confirmar con el responsable",
     "owner": "Responsable",
-    "address": "Direcci?n",
+    "address": "Dirección",
     "email": "Contacto de privacidad",
-    "vat": "N?mero de IVA",
-    "retention": "Conservaci?n de datos",
-    "basis": "Base jur?dica",
+    "vat": "Número de IVA",
+    "retention": "Conservación de datos",
+    "basis": "Base jurídica",
     "transfers": "Transferencias internacionales"
   }
 }

@@ -34,7 +34,7 @@ export default async function Page({ params }) {
           <div className={styles.storyImage}>
             <Image
               src="/images/fondatori.webp"
-              alt="Nuccia e Gabriele, fondatori dello chalet negli anni '60"
+              alt={dict.about.images.founders}
               width={300}
               height={170}
               loading="lazy"
@@ -100,7 +100,7 @@ export default async function Page({ params }) {
         <div className={styles.tocImageWrap}>
           <Image
             src="/images/toc.webp"
-            alt="Il Tóc nel paiolo di rame, piatto tipico bellagino"
+            alt={dict.about.images.toc}
             width={1030}
             height={743}
             loading="lazy"
@@ -167,7 +167,7 @@ export default async function Page({ params }) {
           <div className={styles.closingImage}>
             <Image
               src="/images/vistaTerrazza.webp"
-              alt="Chalet Gabriele visto dall'esterno"
+              alt={dict.about.images.exterior}
               width={1280}
               height={720}
               loading="lazy"

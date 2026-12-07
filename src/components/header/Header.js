@@ -1,5 +1,3 @@
-'use client';
-
 import Link from 'next/link';
 import Nav from '@/components/nav/Nav';
 import LanguageSelector from '@/components/language-selector/LanguageSelector';
@@ -10,7 +8,7 @@ export default function Header({ dict, lang }) {
     <header className={styles.siteHeader}>
       <div className={styles.headerInner}>
 
-        <Link href={`/${lang}`} className={styles.brand} aria-label="Polentoteca Chalet Gabriele home">
+        <Link href={`/${lang}`} className={styles.brand} aria-label={`Polentoteca Chalet Gabriele – ${dict.nav.home}`}>
           <span className={styles.brandMark}>
             CG
           </span>

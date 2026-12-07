@@ -5,7 +5,8 @@
     "menu": "Menu",
     "webcam": "Webcam",
     "news": "News",
-    "contatti": "Contatti"
+    "contatti": "Contatti",
+    "ariaLabel": "Navigazione principale"
   },
   "header": {
     "prenota": "Prenota",
@@ -53,8 +54,13 @@
       "where": "Dove siamo",
       "whereText": "Piano Rancio, Bellagio (CO)<br />Facilmente raggiungibile, ampio parcheggio",
       "hours": "Orari",
-      "hoursText": "Chiuso il lunedì a cena<br />e il martedì tutto il giorno",
       "booking": "Prenotazioni"
+    },
+    "images": {
+      "hero": "Vista panoramica sul Lago di Como",
+      "intro": "Chalet di montagna al tramonto",
+      "signature": "Polenta con ragù della tradizione",
+      "panorama": "Terrazza con vista sul Lago di Como"
     }
   },
   "about": {
@@ -103,6 +109,11 @@
       "title": "Quasi settant'anni e lo stesso paiolo",
       "p1": "Gabriele e Nuccia non ci sono più, ma lo spirito con cui hanno aperto questo posto è rimasto intatto. La cucina funziona ancora come funzionava allora: materie prime vere, ricette di territorio, nessuna scorciatoia.",
       "p2": "Chi sale fin qui lo sa. Non si viene alla Polentoteca per caso. Si viene perché si è sentito dire che vale la salita. E ogni volta si riparte con la sensazione di aver mangiato qualcosa di vero."
+    },
+    "images": {
+      "founders": "Nuccia e Gabriele, fondatori dello chalet, negli anni '60",
+      "toc": "Il Tóc nel paiolo di rame, piatto tipico bellagino",
+      "exterior": "Chalet Gabriele visto dall'esterno"
     }
   },
   "menu": {
@@ -219,25 +230,30 @@
     "sections": [
       {
         "title": "Navigazione e dati tecnici",
-        "text": "Il sito presenta il ristorante e il suo menu. Non contiene moduli di contatto, account o strumenti di analisi del traffico. Il servizio di hosting Cloudflare pu? trattare indirizzi IP, richieste e dati tecnici per erogare e proteggere il sito."
+        "text": "Il sito presenta il ristorante e il suo menu. Non contiene moduli di contatto, account o strumenti di analisi del traffico. Il servizio di hosting Cloudflare può trattare indirizzi IP, richieste e dati tecnici per erogare e proteggere il sito."
       },
       {
         "title": "Memorizzazione sul dispositivo",
-        "text": "Il sito usa sessionStorage per ricordare, durante la sessione, se ? gi? stata mostrata l?animazione iniziale. Questo dato non viene inviato al server. I font sono serviti dal sito."
+        "text": "Il sito usa sessionStorage per ricordare, durante la sessione, se è già stata mostrata l'animazione iniziale. Questo dato non viene inviato al server. I font sono serviti dal sito."
       },
       {
         "title": "Mappa Google",
-        "text": "La mappa non viene caricata automaticamente. Il pulsante di caricamento attiva il servizio Google, che pu? trattare indirizzo IP e cookie secondo la propria informativa. La scelta vale per la pagina aperta; chiudere la mappa interrompe il contenuto incorporato ma non cancella i dati gi? ricevuti da Google."
+        "text": "La mappa non viene caricata automaticamente. Il pulsante di caricamento attiva il servizio Google, che può trattare indirizzo IP e cookie secondo la propria informativa. La scelta vale per la pagina aperta; chiudere la mappa interrompe il contenuto incorporato ma non cancella i dati già ricevuti da Google."
       },
       {
         "title": "Contatti telefonici",
-        "text": "Le prenotazioni avvengono per telefono, al di fuori di questo sito. Il titolare deve completare l?informativa relativa alla gestione delle richieste e delle prenotazioni."
+        "text": "Le prenotazioni si fanno solo per telefono, al di fuori di questo sito. Per gestirle annotiamo nome, numero di telefono, data e numero di persone, oltre a eventuali richieste particolari. Se ci comunichi allergie o intolleranze, le usiamo solo per preparare il servizio. Questi dati non sono usati per marketing né comunicati a terzi e sono conservati come indicato in «Conservazione dei dati»."
       },
       {
         "title": "Diritti",
-        "text": "Nei casi previsti dal GDPR puoi chiedere accesso, rettifica, cancellazione, limitazione, portabilit? o opposizione al trattamento e presentare reclamo al Garante per la protezione dei dati personali."
+        "text": "Nei casi previsti dal GDPR puoi chiedere accesso, rettifica, cancellazione, limitazione, portabilità o opposizione al trattamento e presentare reclamo al Garante per la protezione dei dati personali."
       }
-    ]
+    ],
+    "details": {
+      "retention": "Dati tecnici di navigazione (log del fornitore di hosting): per il tempo necessario alla sicurezza e al funzionamento del sito, secondo le policy di Cloudflare. Dati comunicati per telefono per una prenotazione (nome, numero di telefono, data, numero di persone ed eventuali esigenze come allergie o intolleranze): fino allo svolgimento della prenotazione e comunque non oltre 30 giorni, salvo obblighi di legge. L'indicatore dell'animazione iniziale resta solo sul dispositivo dell'utente e si cancella alla chiusura della scheda.",
+      "legalBasis": "Dati tecnici di navigazione: legittimo interesse del titolare al funzionamento e alla sicurezza del sito (art. 6.1.f GDPR). Prenotazioni telefoniche: esecuzione di misure precontrattuali richieste dall'interessato (art. 6.1.b GDPR). Informazioni su allergie o intolleranze comunicate dal cliente: consenso esplicito dell'interessato, al solo fine di preparare il servizio (art. 9.2.a GDPR). Mappa Google: consenso dell'utente, espresso con il pulsante di caricamento (art. 6.1.a GDPR). Eventuali obblighi di legge, ove applicabili (art. 6.1.c GDPR).",
+      "internationalTransfers": "Cloudflare, Inc. (USA), fornitore di hosting e CDN, opera come responsabile del trattamento: i trasferimenti verso gli Stati Uniti avvengono sulla base dell'EU-U.S. Data Privacy Framework e delle clausole contrattuali standard della Commissione europea. Google LLC (USA) riceve dati solo se l'utente carica la mappa, come titolare autonomo secondo la propria informativa. Nessun altro trasferimento fuori dallo Spazio economico europeo."
+    }
   },
   "termini": {
     "eyebrow": "Termini e Condizioni",
@@ -250,11 +266,11 @@
       },
       {
         "title": "Prenotazioni",
-        "text": "Per disponibilit? e conferma delle prenotazioni contatta il ristorante al numero 031 963624. Eventuali condizioni per gruppi, cancellazioni e servizi speciali devono essere concordate direttamente con il ristorante."
+        "text": "Per disponibilità e conferma delle prenotazioni contatta il ristorante al numero 031 963624. Eventuali condizioni per gruppi, cancellazioni e servizi speciali devono essere concordate direttamente con il ristorante."
       },
       {
         "title": "Menu e informazioni",
-        "text": "Piatti, disponibilit?, prezzi e orari possono cambiare. Prima di prenotare o ordinare, chiedi conferma al ristorante, soprattutto in caso di allergie o intolleranze."
+        "text": "Piatti, disponibilità, prezzi e orari possono cambiare. Prima di prenotare o ordinare, chiedi conferma al ristorante, soprattutto in caso di allergie o intolleranze."
       },
       {
         "title": "Servizi esterni",
@@ -264,7 +280,7 @@
   },
   "map": {
     "title": "Mappa e indicazioni",
-    "notice": "La mappa ? fornita da Google. Caricandola consenti la connessione ai suoi servizi, che possono ricevere il tuo indirizzo IP e utilizzare cookie. Puoi consultare la loro informativa prima di procedere.",
+    "notice": "La mappa è fornita da Google. Caricandola consenti la connessione ai suoi servizi, che possono ricevere il tuo indirizzo IP e utilizzare cookie. Puoi consultare la loro informativa prima di procedere.",
     "load": "Carica la mappa Google",
     "close": "Chiudi la mappa",
     "external": "Apri le indicazioni su Google Maps",

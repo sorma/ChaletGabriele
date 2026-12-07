@@ -5,7 +5,8 @@
     "menu": "Menu",
     "webcam": "Webcam",
     "news": "News",
-    "contatti": "Contact"
+    "contatti": "Contact",
+    "ariaLabel": "Main navigation"
   },
   "header": {
     "prenota": "Book",
@@ -53,8 +54,13 @@
       "where": "Where we are",
       "whereText": "Piano Rancio, Bellagio (CO)<br />Easily accessible, ample parking",
       "hours": "Opening hours",
-      "hoursText": "Closed Monday for dinner<br />and all day Tuesday",
       "booking": "Reservations"
+    },
+    "images": {
+      "hero": "Panoramic view over Lake Como",
+      "intro": "Mountain chalet at sunset",
+      "signature": "Polenta with traditional ragù",
+      "panorama": "Terrace overlooking Lake Como"
     }
   },
   "about": {
@@ -103,6 +109,11 @@
       "title": "Almost seventy years and the same cauldron",
       "p1": "Gabriele and Nuccia are no longer here, but the spirit with which they opened this place has remained intact. The kitchen still works as it did then: real raw materials, local recipes, no shortcuts.",
       "p2": "Those who come up here know it. You don't come to the Polentoteca by chance. You come because you heard it's worth the climb. And every time you leave with the feeling of having eaten something real."
+    },
+    "images": {
+      "founders": "Nuccia and Gabriele, founders of the chalet, in the 1960s",
+      "toc": "Tóc in the copper cauldron, a traditional Bellagio dish",
+      "exterior": "Chalet Gabriele seen from outside"
     }
   },
   "menu": {
@@ -231,13 +242,18 @@
       },
       {
         "title": "Telephone contact",
-        "text": "Bookings take place by telephone, outside this site. The controller must complete the notice for handling enquiries and bookings."
+        "text": "Bookings are made by phone only, outside this website. To manage them we note your name, phone number, date and number of guests, along with any special requests. If you tell us about allergies or intolerances, we use this information only to prepare your meal. This data is not used for marketing or shared with third parties, and is kept as described under \"Data retention\"."
       },
       {
         "title": "Your rights",
         "text": "Where applicable under the GDPR, you may request access, rectification, erasure, restriction, portability or object to processing and lodge a complaint with the Italian data protection authority."
       }
-    ]
+    ],
+    "details": {
+      "retention": "Technical browsing data (hosting provider logs): for as long as needed for the security and operation of the site, in line with Cloudflare's policies. Data provided by phone for a booking (name, phone number, date, number of guests and any requirements such as allergies or intolerances): until the booking has taken place and in any case no longer than 30 days, unless required by law. The flag for the opening animation stays only on the user's device and is deleted when the tab is closed.",
+      "legalBasis": "Technical browsing data: the controller's legitimate interest in the operation and security of the site (Art. 6(1)(f) GDPR). Phone bookings: steps taken at the request of the data subject prior to entering into a contract (Art. 6(1)(b) GDPR). Information on allergies or intolerances provided by the guest: the data subject's explicit consent, solely to prepare the meal (Art. 9(2)(a) GDPR). Google map: the user's consent, given by pressing the load button (Art. 6(1)(a) GDPR). Any legal obligations, where applicable (Art. 6(1)(c) GDPR).",
+      "internationalTransfers": "Cloudflare, Inc. (USA), the hosting and CDN provider, acts as data processor: transfers to the United States are based on the EU-U.S. Data Privacy Framework and the European Commission's standard contractual clauses. Google LLC (USA) receives data only if the user loads the map, as an independent controller under its own privacy policy. No other transfers outside the European Economic Area."
+    }
   },
   "termini": {
     "eyebrow": "Terms & Conditions",
@@ -258,7 +274,7 @@
       },
       {
         "title": "External services",
-        "text": "External links and the Google map lead to services governed by their respective providers? terms."
+        "text": "External links and the Google map lead to services governed by their respective providers' terms."
       }
     ]
   },

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import styles from './Footer.module.css';
+import { businessName, phone, location } from '@/config/business';
 
 export default function Footer({ dict, lang = 'it' }) {
   const navLinks = [
@@ -58,8 +59,8 @@ export default function Footer({ dict, lang = 'it' }) {
         <div className={styles.col}>
           <p className={styles.colTitle}>{dict.nav.contatti}</p>
           <div className={styles.contactList}>
-            <a href="tel:031963624" className={styles.footerLink}>📞 031 963624</a>
-            <p className={styles.address}>📍 Piano Rancio, Bellagio (CO)</p>
+            <a href={phone.href} className={styles.footerLink}>📞 {phone.display}</a>
+            <p className={styles.address}>📍 {location.locality}, {location.city} ({location.province})</p>
             <Link href={localizeUrl('/contatti')} className={styles.footerLink}>{dict.contact.cards.hoursTitle}</Link>
           </div>
         </div>
@@ -70,7 +71,7 @@ export default function Footer({ dict, lang = 'it' }) {
       <div className={styles.footerBottom}>
         <div className={styles.footerBottomInner}>
           <p className={styles.copyright}>
-            © {new Date().getFullYear()} Polentoteca Chalet Gabriele. {dict.footer.rights}
+            © {new Date().getFullYear()} {businessName}. {dict.footer.rights}
           </p>
           <div className={styles.footerLegal}>
             <Link href={localizeUrl("/privacy-policy")} className={styles.legalLink}>{dict.privacy.title}</Link>

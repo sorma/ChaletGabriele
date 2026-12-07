@@ -2,7 +2,8 @@ import { getDictionary } from '@/i18n/dictionaries';
 import styles from './page.module.css';
 import Link from 'next/link';
 import Image from 'next/image';
-import { pageMetadata } from '@/lib/site';
+import { pageMetadata, restaurantJsonLd } from '@/lib/site';
+import { phone, hoursExceptions, location } from '@/config/business';
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
@@ -16,15 +17,19 @@ export default async function HomePage({ params }) {
   
   const localizeUrl = (path) => (path === '/' ? `/${lang}` : `/${lang}${path}`);
 
+  const jsonLd = restaurantJsonLd(lang, dict.home.hero.text);
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
+
       {/* ── HERO ── */}
       <section className={styles.heroSection}>
         <div className={styles.heroShell}>
           <div className={styles.heroBackground}>
             <Image
               src="/images/hero.webp"
-              alt="Vista panoramica sul lago di Como"
+              alt={dict.home.images.hero}
               className={styles.heroImage}
               width={800}
               height={600}
@@ -43,7 +48,7 @@ export default async function HomePage({ params }) {
                 {dict.home.hero.text}
               </p>
               <div className={styles.heroButtons}>
-                <a href="tel:031963624" className={styles.primaryButton}>{dict.home.hero.btnPrimary}</a>
+                <a href={phone.href} className={styles.primaryButton}>{dict.home.hero.btnPrimary}</a>
                 <Link href={localizeUrl("/chi-siamo")} className={styles.secondaryButton}>{dict.home.hero.btnSecondary}</Link>
               </div>
             </div>
@@ -68,7 +73,7 @@ export default async function HomePage({ params }) {
           <div className={styles.introImage}>
             <Image
               src="/images/luogoAutentico.webp"
-              alt="Chalet di montagna al tramonto"
+              alt={dict.home.images.intro}
               width={550}
               height={413}
               loading="lazy"
@@ -85,7 +90,7 @@ export default async function HomePage({ params }) {
           <div className={styles.signatureImage}>
             <Image
               src="/images/polenta.webp"
-              alt="Polenta con ragù della tradizione"
+              alt={dict.home.images.signature}
               width={2000}
               height={1500}
               loading="lazy"
@@ -116,7 +121,7 @@ export default async function HomePage({ params }) {
           </div>
           <div className={styles.factDivider} />
           <div className={styles.factItem}>
-            <strong>1012 m</strong>
+            <strong>{location.altitude}</strong>
             <span>{dict.home.facts.height}</span>
           </div>
           <div className={styles.factDivider} />
@@ -126,7 +131,7 @@ export default async function HomePage({ params }) {
           </div>
           <div className={styles.factDivider} />
           <div className={styles.factItem}>
-            <strong>12 km</strong>
+            <strong>{location.distanceFromBellagio}</strong>
             <span>{dict.home.facts.distance}</span>
           </div>
         </div>
@@ -137,7 +142,7 @@ export default async function HomePage({ params }) {
         <div className={styles.panoramaShell}>
           <Image
             src="/images/vista.webp"
-            alt="Terrazza con vista sul lago di Como"
+            alt={dict.home.images.panorama}
             width={3000}
             height={1688}
             loading="lazy"
@@ -151,7 +156,7 @@ export default async function HomePage({ params }) {
             <p className={styles.panoramaSub}>
               {dict.home.panorama.text}
             </p>
-            <a href="tel:031963624" className={styles.btnHero}>
+            <a href={phone.href} className={styles.btnHero}>
               {dict.home.panorama.btn}
             </a>
           </div>
@@ -169,13 +174,20 @@ export default async function HomePage({ params }) {
           <div className={styles.infoCard}>
             <p className={styles.infoIcon}>🕐</p>
             <p className={styles.infoLabel}>{dict.home.info.hours}</p>
-            <p className={styles.infoValue} dangerouslySetInnerHTML={{ __html: dict.home.info.hoursText }}></p>
+            <p className={styles.infoValue}>
+              {hoursExceptions().map(({ state, days }, i) => (
+                <span key={state}>
+                  {i > 0 && <br />}
+                  {days.map(day => dict.contact.cards.hoursDays[day]).join(', ')}: {dict.contact.cards.hoursStates[state].toLowerCase()}
+                </span>
+              ))}
+            </p>
           </div>
           <div className={styles.infoCard}>
             <p className={styles.infoIcon}>📞</p>
             <p className={styles.infoLabel}>{dict.home.info.booking}</p>
             <p className={styles.infoValue}>
-              <a href="tel:031963624" className={styles.infoPhone}>031 963624</a>
+              <a href={phone.href} className={styles.infoPhone}>{phone.display}</a>
             </p>
           </div>
         </div>

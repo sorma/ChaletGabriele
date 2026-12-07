@@ -25,14 +25,18 @@ npm audit
 
 ## Struttura
 
-- `src/app/[lang]`: pagine, layout, errori e lingue validate.
+La documentazione completa (routing, componenti, i18n, menu/D1, SEO, test e guide "come fare") è in [docs/architettura.md](docs/architettura.md). In breve:
+
+- `src/app/[lang]`: pagine, layout, errori e 404 tradotti, lingue validate.
 - `src/app/api/menu`: endpoint di sola lettura.
 - `src/components`: componenti, mappa su richiesta, documenti legali.
-- `src/i18n`: lingue supportate e dizionari.
+- `src/i18n`: lingue supportate e dizionari (UTF-8, stesse chiavi in tutte le lingue).
 - `src/lib/db-menu.js`: query e validazione dati; `menu.js`: cache Workers condivisa fra pagina e API, TTL 60 secondi per lingua e località Cloudflare. Dopo una modifica al menu, attendere fino a 60 secondi. Le risposte di errore non sono salvate.
+- `src/lib/site.js`: metadata, canonical/hreflang, Open Graph e dati strutturati `Restaurant`.
+- `src/config/business.js`: telefono, orari e località del locale — unica fonte usata da tutte le pagine.
 - `src/config/site.json`: dominio e informazioni aziendali/legali.
 - `scripts`: verifica rilascio, migrazioni ripetibili e controlli del Worker.
-- `tests`: query reali SQLite, casi di dati corrotti, migrazioni e requisiti di rilascio.
+- `tests`: query reali SQLite, casi di dati corrotti, migrazioni, metadata e requisiti di rilascio.
 
 ## Database e migrazioni
 
@@ -54,7 +58,7 @@ Completare `src/config/site.json` con:
 
 1. `url`: dominio definitivo HTTPS, senza percorso.
 2. `business.legalName`, `address`, `privacyEmail`, `vatId`: ragione sociale, indirizzo completo, contatto privacy e partita IVA confermati dall'azienda.
-3. `privacy.retention`, `legalBasis`, `internationalTransfers`: periodi/criteri reali di conservazione, basi giuridiche e trasferimenti/garanzie verificati, inclusi hosting Cloudflare, log, contatti telefonici e servizio Google facoltativo. Aggiornare i testi dei quattro dizionari secondo quanto confermato.
+3. Conservazione, basi giuridiche e trasferimenti internazionali: sono testi tradotti in `privacy.details` (`retention`, `legalBasis`, `internationalTransfers`) dei quattro dizionari, non in `site.json`. Il controllo verifica che siano compilati in ogni lingua. Se cambiano (es. tempi di conservazione delle prenotazioni), aggiornarli in tutte le lingue insieme alla sezione "Contatti telefonici".
 4. `privacy.approved` e `termsApproved`: impostare `true` solo dopo approvazione dei documenti finali da parte del titolare. Le pagine attuali sono bozze, non informative definitive.
 
 ```sh
@@ -73,10 +77,12 @@ npm run deploy
 
 Il comando controlla configurazione, lint, test, build OpenNext e schema/dati del D1 remoto prima del deploy. Le migrazioni remote sono esplicite e non vengono eseguite dal deploy. `upload` esegue gli stessi controlli prima di caricare una versione.
 
-Prima del lancio confermare con l'azienda menu, prezzi, allergeni, orari (nei contatti: martedì chiuso; lunedì/mercoledì/giovedì solo pranzo), descrizioni e immagini. Verificare sul dominio finale HTTPS, collegamenti telefonici, navigazione e lingua su dispositivi mobili, e caricamento della mappa su richiesta. La scelta della mappa non è memorizzata e non genera richieste Google fino al click; chiuderla non cancella eventuali dati/cookie ricevuti dal fornitore.
+Prima del lancio confermare con l'azienda menu, prezzi, allergeni, orari (in `src/config/business.js`: martedì chiuso; lunedì/mercoledì/giovedì solo pranzo; la vecchia frase in home "chiuso il lunedì a cena e il martedì" li contraddiceva ed è stata sostituita da quelli configurati), descrizioni e immagini. La foto `hero.webp` è solo 800×600 px: sostituirla con un originale di almeno 2000 px di larghezza. Verificare sul dominio finale HTTPS, collegamenti telefonici, navigazione e lingua su dispositivi mobili, e caricamento della mappa su richiesta. La scelta della mappa non è memorizzata e non genera richieste Google fino al click; chiuderla non cancella eventuali dati/cookie ricevuti dal fornitore.
 
 I font sono locali. Il sito non integra analytics, form di contatto o prenotazioni online. `sessionStorage` memorizza soltanto l'introduzione per la sessione; se non disponibile, l'animazione viene saltata.
 
 L'osservabilità Workers è abilitata: controllare gli errori con `npx wrangler tail`, configurare conservazione/accessi e un monitor esterno del sito/API. Dopo ogni rilascio eseguire un controllo del menu sul dominio pubblico. Per rollback usare la versione precedente del Worker dalla dashboard Cloudflare; le modifiche ai dati D1 richiedono un ripristino separato dal backup. Credenziali in `.dev.vars`/variabili Cloudflare, mai nel repository.
 
-La workflow `.github/workflows/check.yml` verifica ogni push/PR su Linux senza pubblicare o modificare il database remoto. Il vecchio script `translate.cjs` è una utility storica: per modificare i contenuti correnti aggiornare direttamente i dizionari.
+La workflow `.github/workflows/check.yml` verifica ogni push/PR su Linux senza pubblicare o modificare il database remoto. Per modificare i contenuti aggiornare direttamente i dizionari.
+
+`package.json` forza `terser` 5.51.4 con `overrides` per correggere una vulnerabilità in una dipendenza di OpenNext; rimuovere l'override quando OpenNext aggiornerà la propria dipendenza. La CI esegue `npm audit --audit-level=low`: con nuove segnalazioni fallisce finché le dipendenze non vengono aggiornate.

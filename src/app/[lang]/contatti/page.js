@@ -3,22 +3,13 @@ import styles from './page.module.css';
 import { getDictionary } from '@/i18n/dictionaries';
 import Map from '@/components/map/Map';
 import { pageMetadata } from '@/lib/site';
+import { phone, openingHours, location } from '@/config/business';
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
   const dict = await getDictionary(lang);
   return pageMetadata(lang, '/contatti', dict.contact.hero.eyebrow, dict.contact.hero.lead);
 }
-
-const giorniApertura = [
-  { giornoKey: 'Lunedì',    stato: 'solo-pranzo' },
-  { giornoKey: 'Martedì',   stato: 'chiuso'      },
-  { giornoKey: 'Mercoledì', stato: 'solo-pranzo' },
-  { giornoKey: 'Giovedì',   stato: 'solo-pranzo' },
-  { giornoKey: 'Venerdì',   stato: 'aperto'      },
-  { giornoKey: 'Sabato',    stato: 'aperto'      },
-  { giornoKey: 'Domenica',  stato: 'aperto'      },
-];
 
 export default async function Page({ params }) {
   const lang = (await params)?.lang || 'it';
@@ -38,7 +29,7 @@ export default async function Page({ params }) {
           </p>
           <p className={styles.heroNote}>
             {dict.contact.hero.note}{' '}
-            <a href="tel:031963624" className={styles.heroPhone}>031 963624</a>
+            <a href={phone.href} className={styles.heroPhone}>{phone.display}</a>
           </p>
         </div>
       </section>
@@ -48,16 +39,16 @@ export default async function Page({ params }) {
         <div className="container">
           <div className={styles.infoGrid}>
 
-            <a href="tel:031963624" className={`${styles.infoCard} ${styles.infoCardDark}`}>
+            <a href={phone.href} className={`${styles.infoCard} ${styles.infoCardDark}`}>
               <p className={styles.infoLabel}>{dict.contact.cards.phoneTitle}</p>
-              <p className={styles.infoValue}>031&nbsp;963624</p>
+              <p className={styles.infoValue}>{phone.display}</p>
               <p className={styles.infoNote}>{dict.contact.cards.phoneNote}</p>
             </a>
 
             <div className={styles.infoCard}>
               <p className={styles.infoLabel}>{dict.contact.cards.hoursTitle}</p>
               <div className={styles.orariTable}>
-                {giorniApertura.map(({ giornoKey, stato }) => (
+                {openingHours.map(({ day: giornoKey, state: stato }) => (
                   <div key={giornoKey} className={`${styles.orariRow} ${stato === 'chiuso' ? styles.orariRowChiuso : ''}`}>
                     <span className={styles.orariGiorno}>{dict.contact.cards.hoursDays[giornoKey]}</span>
                     <span className={`${styles.orariStato} ${styles[`orariStato__${stato.replace('-', '')}`]}`}>
@@ -95,12 +86,12 @@ export default async function Page({ params }) {
               <div className={styles.arrivoStats}>
                 <div className={styles.arrivoStat}>
                   <span className={styles.arrivoStatLabel}>{dict.contact.arrive.statAlt}</span>
-                  <span className={styles.arrivoStatValue}>1012 m</span>
+                  <span className={styles.arrivoStatValue}>{location.altitude}</span>
                 </div>
                 <div className={styles.arrivoStatDivider} />
                 <div className={styles.arrivoStat}>
                   <span className={styles.arrivoStatLabel}>{dict.contact.arrive.statDist}</span>
-                  <span className={styles.arrivoStatValue}>12 km</span>
+                  <span className={styles.arrivoStatValue}>{location.distanceFromBellagio}</span>
                 </div>
                 <div className={styles.arrivoStatDivider} />
                 <div className={styles.arrivoStat}>
@@ -145,7 +136,7 @@ export default async function Page({ params }) {
             </p>
           </div>
           <div className={styles.ctaActions}>
-            <a href="tel:031963624" className={styles.ctaBtn}>📞 031 963624</a>
+            <a href={phone.href} className={styles.ctaBtn}>📞 {phone.display}</a>
             <Link href={localizeUrl("/menu")} className={styles.ctaBtnGhost}>{dict.contact.cta.btnGhost}</Link>
           </div>
         </div>
